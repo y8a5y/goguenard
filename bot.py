@@ -1,5 +1,5 @@
 import os, dotenv, discord
-from discord import option, ApplicationContext as Context
+from discord import ApplicationContext as Context
 from subprocess import run, PIPE
 
 bot = discord.Bot()
